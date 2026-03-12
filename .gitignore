@@ -1,0 +1,15 @@
+venv/
+multiagent.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.db
+*.sqlite3
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+logs/
